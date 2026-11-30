@@ -1,0 +1,12 @@
+source 
+Data preparation	src/train.py (cleaning, preprocessing, training), src/rag.py (document chunking)
+ML tool		src/ml_tool.py
+ChromaDB tool	src/rag.py
+Neo4j tool	src/graph_tool.py
+LangGraph agent	src/agent.py, src/tools.py
+Interface	src/main.py, src/app.py
+
+Artifact	Where	How to show it
+ML model	models/churn.joblib	dir models
+Vector database	chroma_db/	streamlit run src/view_db.py
+Neo4j setup script	src/graph_tool.py (seed function)	In Neo4j Query: MATCH (n)-[r]->(m) RETURN n,r,m
