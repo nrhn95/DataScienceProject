@@ -1,0 +1,12 @@
+langgraph
+langchain
+langchain-core
+langchain-google-genai  # or langchain-groq / langchain-ollama
+chromadb
+neo4j
+scikit-learn
+pandas
+joblib
+python-dotenv
+
+streamlit
