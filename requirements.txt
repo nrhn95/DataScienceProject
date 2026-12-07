@@ -1,0 +1,19 @@
+# Tested with Python 3.12 and these versions. Newer minor versions should work.
+langgraph>=1.0,<2
+langchain>=1.0,<2
+langchain-core>=1.0,<2
+chromadb>=1.0,<2
+langchain-chroma>=1.0,<2
+langchain-text-splitters>=1.0,<2
+neo4j>=5.20
+scikit-learn>=1.5
+pandas>=2.2
+joblib>=1.4
+python-dotenv>=1.0
+streamlit>=1.35
+# LLM provider: keep the one you use in LLM_MODEL (uncomment ONE)
+langchain-google-genai
+# langchain-groq
+# langchain-ollama
+# Only to redraw docs/architecture.png:
+# matplotlib

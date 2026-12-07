@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+
+.venv/
+__pycache__/
+*.pyc
+backups/
+logs/*.log
+chroma_db/
+models/
